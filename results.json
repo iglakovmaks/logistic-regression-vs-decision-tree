@@ -1,0 +1,48 @@
+{
+  "Logistic regression": {
+    "accuracy": 0.905,
+    "precision": 0.9354838709677419,
+    "recall": 0.87,
+    "f1": 0.9015544041450777,
+    "confusion": [
+      [
+        94,
+        6
+      ],
+      [
+        13,
+        87
+      ]
+    ],
+    "train_accuracy": 0.8616666666666667
+  },
+  "Decision tree": {
+    "accuracy": 0.955,
+    "precision": 0.9690721649484536,
+    "recall": 0.94,
+    "f1": 0.9543147208121827,
+    "confusion": [
+      [
+        97,
+        3
+      ],
+      [
+        6,
+        94
+      ]
+    ],
+    "train_accuracy": 0.9133333333333333
+  },
+  "repeat": {
+    "seeds": [
+      0,
+      29
+    ],
+    "mean_accuracy": {
+      "Logistic regression": 0.8609999999999999,
+      "Decision tree": 0.9038333333333334
+    },
+    "tree_wins": 30,
+    "ties": 0
+  }
+}
